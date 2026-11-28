@@ -1,0 +1,14 @@
+/target/
+/target-actualizado/
+/runtime/
+/voices/
+/training-data/
+/checkpoints/
+/lightning_logs/
+/dist/
+*.pdf
+*.epub
+*.wav
+*.onnx
+*.ckpt
+.env
